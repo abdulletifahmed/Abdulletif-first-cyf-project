@@ -1,0 +1,46 @@
+.image { width: 1000px; 
+  display: block; 
+  margin-left: auto; 
+  margin-right: auto;
+  border-radius: 10px;
+}
+.first-div{
+  text-align: center;
+  font-size: 18px;
+  font-family: arial;
+  
+}
+
+.image-one  { width: 600px; 
+  margin-left: auto; 
+  margin-right: auto;
+  display: block;
+  border-radius: 10px;
+}
+ 
+
+.image-two { width: 600px; 
+  margin-left: auto; 
+  margin-right: auto;
+  display: block;
+  border-radius: 10px;
+ 
+}
+.unordered{
+ width: fit-content; 
+ margin: 0 auto; 
+ font-size: 18px;
+}
+h2, h3 { 
+  text-align: center; 
+  font-weight: bold; 
+  font-family: Arial; }
+
+h2 { font-size: 21px; } 
+h3 { font-size: 15px; }
+
+.ordered{
+  width: fit-content; 
+  margin: 0 auto; 
+  font-size: 18px;
+}
